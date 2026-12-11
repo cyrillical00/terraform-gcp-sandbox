@@ -7,7 +7,7 @@
 
 # Terraform working directory
 .terraform/
-.terraform.lock.hcl
+# .terraform.lock.hcl is committed on purpose: it pins provider hashes.
 
 # Crash logs
 crash.log
